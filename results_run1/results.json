@@ -1,0 +1,2306 @@
+{
+ "summary": {
+  "cheap": {
+   "tasks": 26,
+   "pass_rate": 0.7307692307692307,
+   "answer_acc": 0.9615384615384616,
+   "tool_acc": 0.7307692307692307,
+   "step_acc": 1.0,
+   "total_cost_usd": 0.002399025,
+   "avg_latency_ms": 3968.4038615176596,
+   "strong_call_share": 0.0
+  },
+  "strong": {
+   "tasks": 26,
+   "pass_rate": 0.8846153846153846,
+   "answer_acc": 1.0,
+   "tool_acc": 0.8846153846153846,
+   "step_acc": 1.0,
+   "total_cost_usd": 0.00477885,
+   "avg_latency_ms": 4269.10747310075,
+   "strong_call_share": 0.9857142857142858
+  },
+  "router": {
+   "tasks": 26,
+   "pass_rate": 0.8461538461538461,
+   "answer_acc": 1.0,
+   "tool_acc": 0.8461538461538461,
+   "step_acc": 1.0,
+   "total_cost_usd": 0.0036279000000000003,
+   "avg_latency_ms": 3071.31978083187,
+   "strong_call_share": 0.4492753623188406
+  }
+ },
+ "misroutes": {
+  "hard_sent_to_cheap": [
+   "h02",
+   "h07",
+   "h08",
+   "h12"
+  ],
+  "easy_sent_to_strong": [
+   "e11"
+  ]
+ },
+ "results": {
+  "cheap": [
+   {
+    "id": "e01",
+    "difficulty": "easy",
+    "expected": "391",
+    "final": "391",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 5.4149999999999995e-05,
+    "latency_ms": 802.088899537921,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e02",
+    "difficulty": "easy",
+    "expected": "12",
+    "final": "12",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 5.4149999999999995e-05,
+    "latency_ms": 692.2089997678995,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e03",
+    "difficulty": "easy",
+    "expected": "1024",
+    "final": "1024",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 5.34e-05,
+    "latency_ms": 681.385800242424,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e04",
+    "difficulty": "easy",
+    "expected": "36",
+    "final": "36",
+    "tools_used": [
+     "calculator",
+     "calculator"
+    ],
+    "steps": 3,
+    "cost_usd": 0.00010035,
+    "latency_ms": 1074.754800181836,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e05",
+    "difficulty": "easy",
+    "expected": "Canberra",
+    "final": "Canberra",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 5.3924999999999996e-05,
+    "latency_ms": 699.8221999965608,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e06",
+    "difficulty": "easy",
+    "expected": "1969",
+    "final": "1969",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 8.557499999999999e-05,
+    "latency_ms": 605.7198005728424,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e07",
+    "difficulty": "easy",
+    "expected": "79",
+    "final": "79",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 5.2575000000000004e-05,
+    "latency_ms": 864.5999995060265,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e08",
+    "difficulty": "easy",
+    "expected": "3776",
+    "final": "3776 meters",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 5.355e-05,
+    "latency_ms": 945.4365000128746,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e09",
+    "difficulty": "easy",
+    "expected": "46",
+    "final": "46",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 5.9999999999999995e-05,
+    "latency_ms": 843.5279000550508,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e10",
+    "difficulty": "easy",
+    "expected": "1889",
+    "final": "1889",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 5.835e-05,
+    "latency_ms": 781.8855000659823,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e11",
+    "difficulty": "easy",
+    "expected": "2000",
+    "final": "2000",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 5.812499999999999e-05,
+    "latency_ms": 922.0749996602535,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e12",
+    "difficulty": "easy",
+    "expected": "100",
+    "final": "100",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 5.4e-05,
+    "latency_ms": 912.3949999921024,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e13",
+    "difficulty": "easy",
+    "expected": "60",
+    "final": "60",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 5.8425e-05,
+    "latency_ms": 820.7682999782264,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e14",
+    "difficulty": "easy",
+    "expected": "Tokyo",
+    "final": "Tokyo",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 5.324999999999999e-05,
+    "latency_ms": 785.9950005076826,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h01",
+    "difficulty": "hard",
+    "expected": "238",
+    "final": "238 meters",
+    "tools_used": [
+     "calculator",
+     "lookup",
+     "lookup",
+     "calculator"
+    ],
+    "steps": 5,
+    "cost_usd": 0.000278025,
+    "latency_ms": 10486.126699484885,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap",
+     "policy=always_cheap",
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h02",
+    "difficulty": "hard",
+    "expected": "80",
+    "final": "80",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 9.0675e-05,
+    "latency_ms": 4996.208100114018,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": false,
+     "steps": true,
+     "passed": false
+    }
+   },
+   {
+    "id": "h03",
+    "difficulty": "hard",
+    "expected": "2",
+    "final": "2",
+    "tools_used": [
+     "lookup",
+     "lookup",
+     "calculator"
+    ],
+    "steps": 4,
+    "cost_usd": 0.00015345,
+    "latency_ms": 9351.00009990856,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap",
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h04",
+    "difficulty": "hard",
+    "expected": "1.28",
+    "final": "1.28 seconds",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 9.4125e-05,
+    "latency_ms": 5072.740199975669,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": false,
+     "steps": true,
+     "passed": false
+    }
+   },
+   {
+    "id": "h05",
+    "difficulty": "hard",
+    "expected": "210",
+    "final": "210",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 6.585e-05,
+    "latency_ms": 4988.82839968428,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": false,
+     "steps": true,
+     "passed": false
+    }
+   },
+   {
+    "id": "h06",
+    "difficulty": "hard",
+    "expected": "199.94",
+    "final": "199.94",
+    "tools_used": [
+     "calculator",
+     "calculator"
+    ],
+    "steps": 3,
+    "cost_usd": 0.00016477499999999998,
+    "latency_ms": 7649.500499945134,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": false,
+     "steps": true,
+     "passed": false
+    }
+   },
+   {
+    "id": "h07",
+    "difficulty": "hard",
+    "expected": "3869",
+    "final": "3869",
+    "tools_used": [
+     "lookup",
+     "lookup",
+     "calculator"
+    ],
+    "steps": 4,
+    "cost_usd": 0.000135225,
+    "latency_ms": 10021.407200489193,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap",
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h08",
+    "difficulty": "hard",
+    "expected": "1464",
+    "final": "1464",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 6.314999999999999e-05,
+    "latency_ms": 4603.644800372422,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": false,
+     "steps": true,
+     "passed": false
+    }
+   },
+   {
+    "id": "h09",
+    "difficulty": "hard",
+    "expected": "9",
+    "final": "9",
+    "tools_used": [
+     "lookup",
+     "lookup",
+     "lookup",
+     "calculator"
+    ],
+    "steps": 5,
+    "cost_usd": 0.00020362499999999998,
+    "latency_ms": 13579.853899776936,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap",
+     "policy=always_cheap",
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h10",
+    "difficulty": "hard",
+    "expected": "24",
+    "final": "24",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 6.6225e-05,
+    "latency_ms": 4774.617800023407,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": false,
+     "steps": true,
+     "passed": false
+    }
+   },
+   {
+    "id": "h11",
+    "difficulty": "hard",
+    "expected": "7078.7",
+    "final": "7078.3",
+    "tools_used": [
+     "calculator",
+     "calculator"
+    ],
+    "steps": 3,
+    "cost_usd": 0.000136875,
+    "latency_ms": 8629.662199877203,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": false,
+     "tools": false,
+     "steps": true,
+     "passed": false
+    }
+   },
+   {
+    "id": "h12",
+    "difficulty": "hard",
+    "expected": "102",
+    "final": "102",
+    "tools_used": [
+     "lookup",
+     "calculator"
+    ],
+    "steps": 3,
+    "cost_usd": 9.719999999999999e-05,
+    "latency_ms": 7592.2467997297645,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "policy=always_cheap",
+     "policy=always_cheap",
+     "policy=always_cheap"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   }
+  ],
+  "strong": [
+   {
+    "id": "e01",
+    "difficulty": "easy",
+    "expected": "391",
+    "final": "391",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 0.0001467,
+    "latency_ms": 583.4727003239095,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e02",
+    "difficulty": "easy",
+    "expected": "12",
+    "final": "12",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 0.0001035,
+    "latency_ms": 414.1759001649916,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e03",
+    "difficulty": "easy",
+    "expected": "1024",
+    "final": "1024",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 0.0001062,
+    "latency_ms": 697.0589999109507,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e04",
+    "difficulty": "easy",
+    "expected": "36",
+    "final": "36",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 0.0001125,
+    "latency_ms": 990.3788003139198,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e05",
+    "difficulty": "easy",
+    "expected": "Canberra",
+    "final": "Canberra.",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 0.00013125,
+    "latency_ms": 1039.1151998192072,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e06",
+    "difficulty": "easy",
+    "expected": "1969",
+    "final": "1969",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 0.00011355,
+    "latency_ms": 979.9274997785687,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e07",
+    "difficulty": "easy",
+    "expected": "79",
+    "final": "79",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 0.00010334999999999999,
+    "latency_ms": 655.5315004661679,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e08",
+    "difficulty": "easy",
+    "expected": "3776",
+    "final": "3776",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 0.000108,
+    "latency_ms": 787.563499994576,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e09",
+    "difficulty": "easy",
+    "expected": "46",
+    "final": "46",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 0.00013319999999999999,
+    "latency_ms": 1069.5158997550607,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e10",
+    "difficulty": "easy",
+    "expected": "1889",
+    "final": "1889",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 0.00010664999999999999,
+    "latency_ms": 998.7677000463009,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e11",
+    "difficulty": "easy",
+    "expected": "2000",
+    "final": "2000",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 0.0001104,
+    "latency_ms": 673.9366999827325,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e12",
+    "difficulty": "easy",
+    "expected": "100",
+    "final": "100",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 0.00011999999999999999,
+    "latency_ms": 1000.0744997523725,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e13",
+    "difficulty": "easy",
+    "expected": "60",
+    "final": "60",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 0.00011384999999999999,
+    "latency_ms": 929.261100012809,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e14",
+    "difficulty": "easy",
+    "expected": "Tokyo",
+    "final": "Tokyo",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 0.00012629999999999998,
+    "latency_ms": 603.5263994708657,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h01",
+    "difficulty": "hard",
+    "expected": "238",
+    "final": "238 meters",
+    "tools_used": [
+     "lookup",
+     "lookup",
+     "calculator"
+    ],
+    "steps": 4,
+    "cost_usd": 0.00028799999999999995,
+    "latency_ms": 5896.147000603378,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h02",
+    "difficulty": "hard",
+    "expected": "80",
+    "final": "80",
+    "tools_used": [
+     "lookup",
+     "calculator"
+    ],
+    "steps": 3,
+    "cost_usd": 0.00027855,
+    "latency_ms": 7654.591900296509,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h03",
+    "difficulty": "hard",
+    "expected": "2",
+    "final": "2",
+    "tools_used": [
+     "lookup",
+     "lookup"
+    ],
+    "steps": 3,
+    "cost_usd": 0.00024944999999999996,
+    "latency_ms": 7704.260800033808,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": false,
+     "steps": true,
+     "passed": false
+    }
+   },
+   {
+    "id": "h04",
+    "difficulty": "hard",
+    "expected": "1.28",
+    "final": "1.28 seconds.",
+    "tools_used": [
+     "lookup",
+     "calculator"
+    ],
+    "steps": 3,
+    "cost_usd": 0.00022409999999999997,
+    "latency_ms": 7186.228899750859,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h05",
+    "difficulty": "hard",
+    "expected": "210",
+    "final": "210",
+    "tools_used": [
+     "lookup",
+     "lookup",
+     "calculator"
+    ],
+    "steps": 4,
+    "cost_usd": 0.00027735,
+    "latency_ms": 9681.065599899739,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h06",
+    "difficulty": "hard",
+    "expected": "199.94",
+    "final": "199.94",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 0.0001542,
+    "latency_ms": 4816.401399672031,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": false,
+     "steps": true,
+     "passed": false
+    }
+   },
+   {
+    "id": "h07",
+    "difficulty": "hard",
+    "expected": "3869",
+    "final": "3869",
+    "tools_used": [
+     "lookup",
+     "lookup",
+     "calculator"
+    ],
+    "steps": 4,
+    "cost_usd": 0.0002538,
+    "latency_ms": 9585.224600043148,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h08",
+    "difficulty": "hard",
+    "expected": "1464",
+    "final": "1464",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 0.00011685,
+    "latency_ms": 4843.559399712831,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": false,
+     "steps": true,
+     "passed": false
+    }
+   },
+   {
+    "id": "h09",
+    "difficulty": "hard",
+    "expected": "9",
+    "final": "9\n\n9",
+    "tools_used": [
+     "lookup",
+     "lookup",
+     "calculator"
+    ],
+    "steps": 4,
+    "cost_usd": 0.00038024999999999995,
+    "latency_ms": 10083.572000730783,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h10",
+    "difficulty": "hard",
+    "expected": "24",
+    "final": "24",
+    "tools_used": [
+     "lookup",
+     "lookup",
+     "calculator"
+    ],
+    "steps": 4,
+    "cost_usd": 0.0002355,
+    "latency_ms": 9837.391200009733,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h11",
+    "difficulty": "hard",
+    "expected": "7078.7",
+    "final": "7078.7",
+    "tools_used": [
+     "lookup",
+     "lookup",
+     "lookup",
+     "calculator",
+     "calculator"
+    ],
+    "steps": 6,
+    "cost_usd": 0.0004923,
+    "latency_ms": 14831.805799156427,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h12",
+    "difficulty": "hard",
+    "expected": "102",
+    "final": "102",
+    "tools_used": [
+     "lookup",
+     "calculator"
+    ],
+    "steps": 3,
+    "cost_usd": 0.00019305,
+    "latency_ms": 7454.239300917834,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "policy=always_strong",
+     "policy=always_strong",
+     "policy=always_strong"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   }
+  ],
+  "router": [
+   {
+    "id": "e01",
+    "difficulty": "easy",
+    "expected": "391",
+    "final": "391",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 5.4149999999999995e-05,
+    "latency_ms": 540.4723002575338,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e02",
+    "difficulty": "easy",
+    "expected": "12",
+    "final": "12",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 5.4149999999999995e-05,
+    "latency_ms": 499.5765998028219,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e03",
+    "difficulty": "easy",
+    "expected": "1024",
+    "final": "1024",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 5.34e-05,
+    "latency_ms": 911.9747001677752,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e04",
+    "difficulty": "easy",
+    "expected": "36",
+    "final": "36",
+    "tools_used": [
+     "calculator",
+     "calculator"
+    ],
+    "steps": 3,
+    "cost_usd": 0.00010035,
+    "latency_ms": 737.4646994285285,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e05",
+    "difficulty": "easy",
+    "expected": "Canberra",
+    "final": "Canberra",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 5.3924999999999996e-05,
+    "latency_ms": 1587.091499939561,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e06",
+    "difficulty": "easy",
+    "expected": "1969",
+    "final": "1969",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 8.557499999999999e-05,
+    "latency_ms": 760.240700095892,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e07",
+    "difficulty": "easy",
+    "expected": "79",
+    "final": "79",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 5.2575000000000004e-05,
+    "latency_ms": 521.2036999873817,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e08",
+    "difficulty": "easy",
+    "expected": "3776",
+    "final": "3776 meters",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 5.355e-05,
+    "latency_ms": 943.3440999127924,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e09",
+    "difficulty": "easy",
+    "expected": "46",
+    "final": "46",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 5.9999999999999995e-05,
+    "latency_ms": 848.4514998272061,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e10",
+    "difficulty": "easy",
+    "expected": "1889",
+    "final": "1889",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 5.835e-05,
+    "latency_ms": 732.7605001628399,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e11",
+    "difficulty": "easy",
+    "expected": "2000",
+    "final": "2000",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 0.0001104,
+    "latency_ms": 906.3869998790324,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "multi_step_cue:then",
+     "multi_step_cue:then"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e12",
+    "difficulty": "easy",
+    "expected": "100",
+    "final": "100",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 5.4e-05,
+    "latency_ms": 899.9654999934137,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e13",
+    "difficulty": "easy",
+    "expected": "60",
+    "final": "60",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 5.8425e-05,
+    "latency_ms": 643.675200175494,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "e14",
+    "difficulty": "easy",
+    "expected": "Tokyo",
+    "final": "Tokyo",
+    "tools_used": [
+     "lookup"
+    ],
+    "steps": 2,
+    "cost_usd": 5.324999999999999e-05,
+    "latency_ms": 594.9828000739217,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h01",
+    "difficulty": "hard",
+    "expected": "238",
+    "final": "238 meters",
+    "tools_used": [
+     "lookup",
+     "lookup",
+     "calculator"
+    ],
+    "steps": 4,
+    "cost_usd": 0.00028799999999999995,
+    "latency_ms": 4088.097999803722,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "multi_step_cue:then",
+     "multi_step_cue:then",
+     "multi_step_cue:then",
+     "multi_step_cue:then"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h02",
+    "difficulty": "hard",
+    "expected": "80",
+    "final": "80",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 9.0675e-05,
+    "latency_ms": 969.4638000801206,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": false,
+     "steps": true,
+     "passed": false
+    }
+   },
+   {
+    "id": "h03",
+    "difficulty": "hard",
+    "expected": "2",
+    "final": "2",
+    "tools_used": [
+     "lookup",
+     "lookup"
+    ],
+    "steps": 3,
+    "cost_usd": 0.00024585,
+    "latency_ms": 7200.286500621587,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "multi_step_cue:then",
+     "multi_step_cue:then",
+     "multi_step_cue:then"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": false,
+     "steps": true,
+     "passed": false
+    }
+   },
+   {
+    "id": "h04",
+    "difficulty": "hard",
+    "expected": "1.28",
+    "final": "1.28 seconds.",
+    "tools_used": [
+     "lookup",
+     "calculator"
+    ],
+    "steps": 3,
+    "cost_usd": 0.00022409999999999997,
+    "latency_ms": 7468.586000613868,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "multi_step_cue:round",
+     "multi_step_cue:round",
+     "multi_step_cue:round"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h05",
+    "difficulty": "hard",
+    "expected": "210",
+    "final": "210",
+    "tools_used": [
+     "lookup",
+     "lookup",
+     "calculator"
+    ],
+    "steps": 4,
+    "cost_usd": 0.00027735,
+    "latency_ms": 10181.011700071394,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "multi_step_cue:then",
+     "multi_step_cue:then",
+     "multi_step_cue:then",
+     "multi_step_cue:then"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h06",
+    "difficulty": "hard",
+    "expected": "199.94",
+    "final": "199.94",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 0.0001542,
+    "latency_ms": 4859.974100254476,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "multi_step_cue:rounded",
+     "multi_step_cue:rounded"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": false,
+     "steps": true,
+     "passed": false
+    }
+   },
+   {
+    "id": "h07",
+    "difficulty": "hard",
+    "expected": "3869",
+    "final": "3869",
+    "tools_used": [
+     "lookup",
+     "lookup",
+     "calculator"
+    ],
+    "steps": 4,
+    "cost_usd": 0.000135225,
+    "latency_ms": 1753.4806998446584,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple",
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h08",
+    "difficulty": "hard",
+    "expected": "1464",
+    "final": "1464",
+    "tools_used": [
+     "calculator"
+    ],
+    "steps": 2,
+    "cost_usd": 6.285e-05,
+    "latency_ms": 588.3785001933575,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": false,
+     "steps": true,
+     "passed": false
+    }
+   },
+   {
+    "id": "h09",
+    "difficulty": "hard",
+    "expected": "9",
+    "final": "9\n\n9",
+    "tools_used": [
+     "lookup",
+     "lookup",
+     "calculator"
+    ],
+    "steps": 4,
+    "cost_usd": 0.00038024999999999995,
+    "latency_ms": 8311.090999748558,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "multi_step_cue:then",
+     "multi_step_cue:then",
+     "multi_step_cue:then",
+     "multi_step_cue:then"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h10",
+    "difficulty": "hard",
+    "expected": "24",
+    "final": "24",
+    "tools_used": [
+     "lookup",
+     "calculator"
+    ],
+    "steps": 3,
+    "cost_usd": 0.000243,
+    "latency_ms": 7395.127600058913,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "multi_step_cue:compare",
+     "multi_step_cue:compare",
+     "multi_step_cue:compare"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h11",
+    "difficulty": "hard",
+    "expected": "7078.7",
+    "final": "7078.7",
+    "tools_used": [
+     "lookup",
+     "lookup",
+     "lookup",
+     "calculator",
+     "calculator"
+    ],
+    "steps": 6,
+    "cost_usd": 0.0005271,
+    "latency_ms": 14883.524800650775,
+    "models": [
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b",
+     "openai/gpt-oss-120b"
+    ],
+    "routes": [
+     "multi_step_cue:then",
+     "multi_step_cue:then",
+     "multi_step_cue:then",
+     "multi_step_cue:then",
+     "multi_step_cue:then",
+     "multi_step_cue:then"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   },
+   {
+    "id": "h12",
+    "difficulty": "hard",
+    "expected": "102",
+    "final": "102",
+    "tools_used": [
+     "lookup",
+     "calculator"
+    ],
+    "steps": 3,
+    "cost_usd": 9.719999999999999e-05,
+    "latency_ms": 1027.7007999829948,
+    "models": [
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b",
+     "openai/gpt-oss-20b"
+    ],
+    "routes": [
+     "default_short_simple",
+     "default_short_simple",
+     "default_short_simple"
+    ],
+    "error": null,
+    "scores": {
+     "answer": true,
+     "tools": true,
+     "steps": true,
+     "passed": true
+    }
+   }
+  ]
+ }
+}
